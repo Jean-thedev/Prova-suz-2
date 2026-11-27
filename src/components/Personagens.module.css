@@ -1,0 +1,67 @@
+.perfilPersonagem {
+  display: flex;
+  flex-direction: column;
+  background-color: #1a1a2c;
+  border: 1px solid #424286;
+  border-radius: 14px;
+  overflow: hidden;
+  max-width: 280px;
+  width: 100%;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.perfilPersonagemImagem {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+
+.fotoPersonagem {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.detalhesPersonagem {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tituloPersonagem {
+  align-self: flex-start;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background-color: #27273f;
+  color: #cbd5e1;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.detalhesPersonagem h4 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #ffffff;
+}
+
+.descricao {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: #cbd5e1;
+}
+
+.fichaTecnica {
+  list-style: none;
+  margin: 4px 0 0 0;
+  padding: 8px 0 0 0;
+  border-top: 1px solid #2e2e4a;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.84rem;
+  color: #e2e8f0;
+}

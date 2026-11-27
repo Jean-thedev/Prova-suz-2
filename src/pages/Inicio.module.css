@@ -1,0 +1,26 @@
+.lugarHiperLegal {
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 28px;
+  background-color: #1a1a2c;
+  border: 1px solid #424286;
+  border-radius: 16px;
+  text-align: center;
+  color: #e4e4e7;
+  box-shadow: 0 8px 24px rgba(23, 22, 22, 0.45);
+}
+
+.lugarHiperLegal h2 {
+  font-size: 1.45rem;
+  line-height: 1.45;
+  color: #ffffff;
+  margin: 0 0 16px 0;
+}
+
+.lugarHiperLegal p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #cbd5e1;
+  max-width: 600px;
+  margin: 0 auto 28px auto;
+}

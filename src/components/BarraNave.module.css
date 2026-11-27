@@ -1,0 +1,10 @@
+.BarraNave {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 16px 32px;
+  background-color: #024c06;
+  border-bottom: 1px solid #295ce8;
+}
